@@ -74,4 +74,4 @@ while True:
         print("Invalid Choice")
 
 end = time.time()
- sprint("Run time of the program is", end - start)
+   sprint("Run time of the program is", end - start)
